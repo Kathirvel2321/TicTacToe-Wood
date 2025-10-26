@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --wood-bg: #8b5a2b;
+  --wood-text: #4a3728;
+}
+body {
+  background-color: var(--wood-bg);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='%239C92AC' fill-opacity='0.1'%3E%3Cpath fill-rule='evenodd' d='M11 0l5 20H6l5-20zm42 31a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM0 72h40v4H0v-4zm0-8h31.4v4H0v-4zm20-16h20v4H20v-4zM0 56h40v4H0v-4zm0-8h20v4H0v-4zm0-8h40v4H0v-4zm0-8h20v4H0v-4zm0-8h40v4H0v-4zm0-8h20v4H0v-4zM40 0h40v4H40V0zm40 8h-20v4h20V8zm-20 8h20v4H60v-4zm20 8h-40v4h40v-4zm0 8h-20v4h20v-4zm-20 8h20v4H60v-4zm20 8h-40v4h40v-4zm0 8h-20v4h20v-4zm-20 8h20v4H60v-4zm20 8h-40v4h40v-4zm0 8h-20v4h20v-4z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.heading {
+  text-shadow: 1px 1px 0 rgba(78, 41, 5, 0.505);
+}
+
+.btn {
+  @apply m-2 p-2 text-2xl w-full  flex justify-center rounded-lg;
+}
+.btn {
+  background-color: var(--wood-light);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23000000' fill-opacity='0.05'%3E%3Cpath d='M120 0L0 120h120V0zM24 0L0 24V0h24zM48 0L0 48V0h48zM72 0L0 72V0h72zM96 0L0 96V0h96z'/%3E%3C/g%3E%3C/svg%3E");
+  color: var(--text-carved);
+  font-family: "Crete Round", serif;
+  border-radius: 0.75rem;
+  box-shadow: inset 0 -4px 8px rgba(0, 0, 0, 0.2), 0 2px 4px rgba(0, 0, 0, 0.3);
+  text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.2);
+  transition: all 0.2s ease-in-out;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: inset 0 -2px 6px rgba(0, 0, 0, 0.3), 0 4px 8px rgba(0, 0, 0, 0.4),
+    0 0 20px var(--wood-glow);
+  color: var(--text-carved-hover);
+  background-color: #815829;
+}
+
+.board{
+  font-family: "Patrick Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+.box-container{
+  box-shadow: inset 0px 0px 20px rgb(93, 50, 8);
+}
+.box{
+  box-shadow: inset 0 0 20px rgb(88, 56, 11);
+  
+  
+}
